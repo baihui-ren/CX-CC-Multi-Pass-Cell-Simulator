@@ -1,0 +1,6 @@
+.venv/
+.deps/
+.matplotlib-cache/
+__pycache__/
+.pytest_cache/
+*.pyc
